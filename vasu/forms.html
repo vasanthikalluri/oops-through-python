@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>demo</title>
+
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    .head{
+    border:2px solid black;
+        width: 100%;
+        height: 5vw;
+        background-color: coral;
+padding-top: 2vw;
+    }
+    h1{
+        color:white;
+        margin-left:48vw;
+        padding-top: 1vw;
+    }
+    .body{
+        background-color: rgb(128, 128, 128);
+    }
+   .box{ 
+        border:2px solid black;
+        width: 40vw;
+        height:25vw;
+        margin-left:30vw;
+        margin-top:5vw;
+        border-radius :10px;
+        text-align:center;
+        padding : 2vw;
+   }
+        label{
+            font-size:large;
+        }
+       
+    
+    input[type="text"],input[type="email"]
+    textarea{
+        width:15vw;
+        height:2vw;
+        border-radius: 5px;
+        border:0.5px solid black;
+    }
+    input[type="radio"]{
+        width:2vw;
+    
+    }select{
+        width:5vw;
+        height:2vw;
+        border-radius: 10px;
+    }
+    .btn{
+        margin-left: 50vw;
+        margin-top: 1vw;
+        width:6vw;
+        height:2vw;
+        font-size:1vw;
+        border-radius:10px;
+        background-color:blanchedalmond;
+    }
+    .btn:hover{
+        background-color: ghostwhite;
+        width:100px;
+    }
+    input[type="text"]:hover{
+        border:3px solid blueviolet;
+    }input[type="email"]:hover{
+        border:3px solid blueviolet;
+    }
+    textarea:hover{
+        border:3px solid blueviolet;
+    }
+
+</style>
+</head>
+<body>
+
+   <div class="head"><div>
+    <h1 class="h">Form</h1> 
+    </div>  
+    <div class="box">
+        <from>
+    <label for="">
+        ID:
+        <input type="text" placeholder="Enter your Id">
+    </label><br><br>
+    <label for=""> 
+        Name:
+        <input type="text" placeholder="Enter your class">
+    </label><br></br>
+    <label for="">
+        Email:
+        <input type="email" placeholder="enter your mail">
+        
+    </label><br></br>
+    <label for="">
+        Phone number:
+        <input type="text" placeholder="enter ur phone number">
+</label> <br></br>
+<label for="">
+    Gender:
+    <input type="radio" name="gender">Male
+    <input type="radio" name="gender">Female
+     </label><br></br>
+    <label for="">
+        Adress:
+       <textarea nam e="" id="" rows="4" cols="30"></textarea>
+    </label><br></br>  
+
+<label for="">
+    Branch:
+    <select name="select_one"id="">
+        <option value=""
+>CSE</option>    </select>
+</label><br></br>
+</form>
+</div>
+<button class="btn">submit</button>
+</body> 
+</html>
